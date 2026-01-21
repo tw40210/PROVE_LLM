@@ -1,7 +1,7 @@
 import streamlit as st
 
 # Import the tab modules
-from LLMJudges_frontend.src import judgement_tab, report_tab
+from LLMJudges_frontend.src import analysis_tab, judgement_tab, report_tab
 from LLMJudges_frontend.src.utils import (
     authenticate_user,
     get_logged_in_user,
@@ -99,7 +99,7 @@ def main() -> None:
         unsafe_allow_html=True,
     )
 
-    tabs = st.tabs(["📊 Report", "⚖️ Judgement"])
+    tabs = st.tabs(["📊 Report", "⚖️ Judgement", "📈 Analysis"])
 
     with tabs[0]:
         # Render the report tab as the first, switchable tab
@@ -108,6 +108,10 @@ def main() -> None:
     with tabs[1]:
         # Render the judgement tab
         judgement_tab.main(limit, status_filter, company_filter)
+
+    with tabs[2]:
+        # Render the analysis tab
+        analysis_tab.main(limit, status_filter, company_filter)
 
 
 if __name__ == "__main__":
