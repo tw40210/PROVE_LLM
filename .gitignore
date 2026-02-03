@@ -6,9 +6,12 @@ FROAV_LLM.egg-info/
 **/__pycache__/
 build/
 static/
+data/
+archive/
 
 # Environment variables
 .env
 src/config/.env
 *.env
 !.env.example
+interaction_old/interaction_2.json
