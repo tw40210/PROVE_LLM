@@ -14,4 +14,3 @@ archive/
 src/config/.env
 *.env
 !.env.example
-interaction_old/interaction_2.json

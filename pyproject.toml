@@ -25,6 +25,8 @@ dependencies = [
   "pyupgrade>=3.20.0",
   "psycopg[binary]>=3.2.10",
   "streamlit>=1.28.0",
+  "plotly>=5.0.0",
+  "matplotlib>=3.5.0",
 ]
 
 [project.optional-dependencies]

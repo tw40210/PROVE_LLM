@@ -252,13 +252,13 @@ def display_execution_data(execution_data: Dict[str, Any], execution_id: int) ->
                                 st.json(step)
             else:
                 with st.expander("**Mid Steps**", expanded=False):
-                    st.json(mid_steps, key=f"mid_steps_{execution_id}")
+                    st.json(mid_steps)
 
     # Display other fields
     other_fields = {k: v for k, v in execution_data.items() if k not in ["output", "mid_steps"]}
     if other_fields:
         with st.expander("**Other Fields:**"):
-            st.json(other_fields, key=f"other_fields_{execution_id}")
+            st.json(other_fields)
 
     # Display all collected observations
     if collected_observations:

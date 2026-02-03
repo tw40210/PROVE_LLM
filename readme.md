@@ -137,3 +137,9 @@ const models = [
         'Deepseek 3.1 (Model 2)'
       ]
 ```
+
+
+## Development log
+================================================================================
+0.1.1 Add workflows in `n8n_resources` to directly import external reports or user feedback
+0.1.0 Frist version
