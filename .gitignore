@@ -7,9 +7,11 @@ FROAV_LLM.egg-info/
 build/
 static/
 data/
+archive/
 
 # Environment variables
 .env
 src/config/.env
 *.env
 !.env.example
+
